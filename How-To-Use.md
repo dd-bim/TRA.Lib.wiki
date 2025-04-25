@@ -10,6 +10,6 @@ As geometries inside a TRA file are defined abstract by parameters type, length,
 # Transform /Transform VA
 By adding a transform container to the stack. TRA-elements can by transformed in other coordinate systems. Applying a transform not only affects the start point of a geometry element, but also has impact to the geometry parameters. By enabling **Optimize Heading and Length** these parameters a fitted to restore a consistent geometry after transform.
 # Export
-Exporting is possible to .csv and TRA/GRA. 
+Exporting is possible to .csv and TRA/GRA. Therefore the corresponding buttons on each Track-container instance can be used. To save all TRA(GRA) the **Save all** button can be used. 
 
 
