@@ -9,6 +9,9 @@ TRA. Tool follows the concept of batch processing of the loaded files, combinati
 As geometries inside a TRA file are defined by parameters type, length, radius1 and radius2, 2/3D points have to be sampled to provide a visualization or export poly-line coordinates as csv. The interpolation container has two options: First is **Delta** defining the distance between sampled points, the second **Tolerance** describes the maximum allowed difference between the geometry and the sampled poly-line. This ensures a higher density of sampling-points at areas with higher curvature values. Pressing the **Interpolate** button, starts the sampling of all previous Track-geometries (see [Batch processing](#Batch-processing)). Depending on the amount of geometries and their complexity (some geometry types can only be calculated iterative) this can take some time. When a interpolation is calculated, the [[PlotView|Plot-View]] window shows up
 # Transform /Transform VA
 By adding a transform container to the stack. TRA-elements can by transformed in other coordinate systems. Applying a transform not only affects the start point of a geometry element, but also has impact to the geometry parameters. By enabling **Optimize Heading and Length** these parameters a fitted to restore a consistent geometry after transform.
+
+For more information about the different transform-options please see: https://github.com/dd-bim/egbt22trans/tree/main/egbt22trans
+
 # Export
 Exporting is possible to TRA/GRA, csv and .dxf. Therefore the _Export_ button on each Track-container instance can be used. To save all TRA(GRA) instances as TRA the **Save all** button can be used. 
 
