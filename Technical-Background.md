@@ -66,7 +66,7 @@ Tolerance to trigger warnings if the heading at geometries end-point and success
 ### Continuity Of Curvature Tolerance
 Tolerance to trigger warnings if the curvature at geometries end-point and successors-elements start-point exceeds this value. Value is calculated as 1/m.
 ### Literature
-## Calculation of Bloss-Curves & Klothoids
+Calculation of Bloss-Curves & Klothoids
 [Untersuchungen zu Auswirkungen von Geschwindigkeitserhöhungen auf 
 Bahnstrecken im Bestand - A. Nottbeck](https://mediatum.ub.tum.de/doc/1295100/document.pdf)
 [Charakterisierung von Einzelfehlern im Eisenbahnoberbau aus Messfahrten der Regelinspektion und dem Fahrwegmonitoring mit Regelzügen - C. Sandner](https://nbn-resolving.org/urn:nbn:de:bvb:91-diss-20220322-1621538-1-7)
