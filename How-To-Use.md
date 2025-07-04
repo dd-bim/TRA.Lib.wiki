@@ -10,6 +10,8 @@ As geometries inside a TRA file are defined by parameters type, length, radius1 
 # Transform /Transform VA
 By adding a transform container to the stack. TRA-elements can by transformed in other coordinate systems. Applying a transform not only affects the start point of a geometry element, but also has impact to the geometry parameters. By enabling **Optimize Heading and Length** these parameters a fitted to restore a consistent geometry after transform.
 
+During the transformation, the coordinates are internally checked to ensure they lie within the valid bounding box for this CRS. This bounding box is defined by egbt22lib. If one or more points of a track—either interpolation points or element start points—fall outside the bounding box, a warning is displayed listing all affected elements for that track.
+
 For more information about the different transform-options please see: https://github.com/dd-bim/egbt22trans/tree/main/egbt22trans
 
 # Export
