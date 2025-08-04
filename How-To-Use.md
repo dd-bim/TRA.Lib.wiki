@@ -15,6 +15,7 @@ During the transformation, the coordinates are internally checked to ensure they
 For more information about the different transform-options please see: https://github.com/dd-bim/egbt22trans/tree/main/egbt22trans
 
 # Export
-Exporting is possible to TRA/GRA, csv and .dxf. Therefore the _Export_ button on each Track-container instance can be used. To save all TRA(GRA) instances as TRA the **Save all** button can be used. 
+Exporting is possible to TRA/GRA, csv and .dxf. Therefore the _Export_ button on each Track-container instance can be used. The target filetype can be selected by Filetype dropdown in the save file dialog.
+To save all TRA(GRA) instances as TRA the **Save all** button can be used. 
 
 
